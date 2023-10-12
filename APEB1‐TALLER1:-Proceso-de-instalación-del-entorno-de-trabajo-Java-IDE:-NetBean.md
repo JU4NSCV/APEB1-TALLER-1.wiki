@@ -12,4 +12,3 @@ Instalar el JDK: ![captura de pantalla](https://github.com/JU4NSCV/APEB1-TALLER-
 
 Programa en el IDE: Netbean
 
-![DEBER](https://github.com/JU4NSCV/APEB1-TALLER-1/blob/main/deber.png)
