@@ -8,4 +8,4 @@ Estudiante: Juan Sebastian Cueva Valdivieso
 
 Descargamos el JDK del [Repositorio Oracle](https://www.oracle.com/java/technologies/downloads/#jdk21-windows)
 
-Instalar el JDK: 
+Instalar el JDK: ![captura de pantalla](https://github.com/JU4NSCV/APEB1-TALLER-1/blob/main/Captura%20de%20pantalla%202023-10-12%20170834.png)
