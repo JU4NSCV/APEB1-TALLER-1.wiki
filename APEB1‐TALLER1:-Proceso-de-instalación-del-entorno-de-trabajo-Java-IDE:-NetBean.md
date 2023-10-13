@@ -71,7 +71,7 @@ Estudiante: Juan Sebastian Cueva Valdivieso
 
 `Le daremos un nombre y una dirección dentro de nuestro almacenamiento para guardarlo`
 
-![16](https://github.com/JU4NSCV/APEB1-TALLER-1/blob/main/16.PNG)
+![18](https://github.com/JU4NSCV/APEB1-TALLER-1/blob/main/imagen_2023-10-12_221525848.png)
 
 `Una vez hecho lo anterior crearemos nuestro primer ¨Hola mundo¨ en java. Para ello escribiremos el siguiente comando "System.out.println(¨Texto¨)". Una vez realizado aplastaremos la tecla F6 de nuestro teclado para hacer correr nuestro primer programa`
 
