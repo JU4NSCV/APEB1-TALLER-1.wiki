@@ -22,7 +22,6 @@ Estudiante: Juan Sebastian Cueva Valdivieso
 
 `Esperamos a la instalación del IDE y una vez acabado podemos salir en "Close"` 
 
-
    1.3. Comprobación de la instalación del JDK:
 
 `Para ello vamos a nuestro teclado y aplastamos la siguiente combinación de teclas. Una vez abierto escribimos "CMD" con el fin de abrir la consola`
@@ -69,9 +68,9 @@ Estudiante: Juan Sebastian Cueva Valdivieso
 
 ![17](https://github.com/JU4NSCV/APEB1-TALLER-1/blob/main/17.PNG)
 
-`Le daremos un nombre y una dirección dentro de nuestro almacenamiento para guardarlo`
+`Le daremos un nombre y una dirección dentro de nuestro almacenamiento para guardarlo.`
 
 ![18](https://github.com/JU4NSCV/APEB1-TALLER-1/blob/main/imagen_2023-10-12_221525848.png)
 
-`Una vez hecho lo anterior crearemos nuestro primer ¨Hola mundo¨ en java. Para ello escribiremos el siguiente comando "System.out.println(¨Texto¨)". Una vez realizado aplastaremos la tecla F6 de nuestro teclado para hacer correr nuestro primer programa`
+`Una vez hecho lo anterior crearemos nuestro primer ¨Hola mundo¨ en java. Para ello escribiremos el siguiente comando "System.out.println(¨Texto¨)". Una vez realizado aplastaremos la tecla F6 de nuestro teclado para hacer correr nuestro primer programa.`
 
