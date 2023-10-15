@@ -21,6 +21,9 @@ Juan Sebastian Cueva Valdivieso
 
 * Dependiendo de nuestro sistema operativo escogemos la opción a instalar:        **[Linux](https://www.oracle.com/java/technologies/downloads/#jdk21-linux) -- [macOS](https://www.oracle.com/java/technologies/downloads/#jdk21-mac) -- [Windows](https://www.oracle.com/java/technologies/downloads/#jdk21-windows)**
 
+> [!IMPORTANT]  
+> Descargar el [JDK 20](https://www.oracle.com/java/technologies/javase/jdk20-archive-downloads.html), ya que NetBeans 19 aun no tiene soporte con JDK 21 ([Información recopilada](https://stackoverflow.com/questions/77188626/jdk-21-windows-not-compatible-to-netbeans-19-installer#:~:text=The%20documentation%20clearly%20states%20that,JDK%2011%2C%2017%20and%2020.)). El proceso de instalación es el mismo que esta documentado a continuación. 
+
 <p align="center">
 <img src="https://github.com/JU4NSCV/APEB1-TALLER-1/blob/main/1.PNG" width="504" height="385">
 </p>
