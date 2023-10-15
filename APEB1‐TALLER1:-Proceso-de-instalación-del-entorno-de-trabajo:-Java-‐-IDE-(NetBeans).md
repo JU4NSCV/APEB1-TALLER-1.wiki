@@ -164,4 +164,7 @@ Juan Sebastian Cueva Valdivieso
  <img src="https://github.com/JU4NSCV/APEB1-TALLER-1/blob/main/imagen_2023-10-12_221525848.png" width="800" height="500">
 </p>
 
+> [!NOTE]  
+> No olvidar `;` al final de cada línea de código en Java
+
 </details>
