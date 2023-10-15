@@ -137,8 +137,8 @@ Juan Sebastian Cueva Valdivieso
   ### 3.1. "Hello word" usando JAVA
   
   <p align="center">
-           <img src="https://github.com/JU4NSCV/APEB1-TALLER-1/blob/main/13.png" width="500" height="400">
-		   <img src="https://github.com/JU4NSCV/APEB1-TALLER-1/blob/main/imagen_2023-10-15_133357953.png" width="500" height="400">
+           <img src="https://github.com/JU4NSCV/APEB1-TALLER-1/blob/main/13.png" width="400" height="425">
+		   <img src="https://github.com/JU4NSCV/APEB1-TALLER-1/blob/main/imagen_2023-10-15_133357953.png" width="400" height="425">
 		</p>
 		
 `Primero, abriremos el Netbeans y crearemos un nuevo proyecto`
