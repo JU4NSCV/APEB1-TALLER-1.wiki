@@ -112,8 +112,8 @@ Juan Sebastian Cueva Valdivieso
 ***
 
  <p align="center">
-       <img src="https://github.com/JU4NSCV/APEB1-TALLER-1/blob/main/9.1.PNG" width="508" height="385">
-	   <img src="https://github.com/JU4NSCV/APEB1-TALLER-1/blob/main/12.PNG" width="508" height="385">
+       <img src="https://github.com/JU4NSCV/APEB1-TALLER-1/blob/main/9.1.PNG" width="425" height="450">
+	   <img src="https://github.com/JU4NSCV/APEB1-TALLER-1/blob/main/12.PNG" width="425" height="450">
     </p>
 
 `Le damos click en instalar si deseamos que la aplicación este pendiente de actualizaciones, caso contrario desmarcamos el casillero y esperamos a que finalice`
