@@ -25,7 +25,7 @@ Juan Sebastian Cueva Valdivieso
 > Descargar el [JDK 20](https://www.oracle.com/java/technologies/javase/jdk20-archive-downloads.html), ya que NetBeans 19 aun no tiene soporte con JDK 21 ([Información recopilada](https://stackoverflow.com/questions/77188626/jdk-21-windows-not-compatible-to-netbeans-19-installer#:~:text=The%20documentation%20clearly%20states%20that,JDK%2011%2C%2017%20and%2020.)). El proceso de instalación es el mismo que esta documentado a continuación. 
 
 <p align="center">
-<img src="https://github.com/JU4NSCV/APEB1-TALLER-1/blob/main/1.PNG" width="504" height="385">
+<img src="https://github.com/JU4NSCV/APEB1-TALLER-1/blob/main/1.PNG" width="425" height="450">
 </p>
 
 `Ejecutamos el instalador y le damos click en next`
@@ -36,7 +36,7 @@ Juan Sebastian Cueva Valdivieso
 
 
  <p align="center">
-       <img src="https://github.com/JU4NSCV/APEB1-TALLER-1/blob/main/2.PNG" width="460" height="340"><img src="https://github.com/JU4NSCV/APEB1-TALLER-1/blob/main/3.PNG" width="460" height="340">
+       <img src="https://github.com/JU4NSCV/APEB1-TALLER-1/blob/main/2.PNG" width="425" height="450"><img src="https://github.com/JU4NSCV/APEB1-TALLER-1/blob/main/3.PNG" width="425" height="450">
     </p>
 
 `En Change podemos cambiar la ruta de instalación. En mi caso lo ubicare en una carpeta llamada: "lenguajes" dentro del disco C y daremos click en "OK" y Next`
