@@ -45,8 +45,8 @@ Juan Sebastian Cueva Valdivieso
 ***
 
 <p align="center">
-       <img src="https://github.com/JU4NSCV/APEB1-TALLER-1/blob/main/4.PNG" width="450" height="450">
-       <img src="https://github.com/JU4NSCV/APEB1-TALLER-1/blob/main/5.PNG" width="450" height="450">
+       <img src="https://github.com/JU4NSCV/APEB1-TALLER-1/blob/main/4.PNG" width="500" height="400">
+       <img src="https://github.com/JU4NSCV/APEB1-TALLER-1/blob/main/5.PNG" width="500" height="400">
     </p>
 
 `Esperamos a que termine y una vez acabado podemos salir en "Close"` 
