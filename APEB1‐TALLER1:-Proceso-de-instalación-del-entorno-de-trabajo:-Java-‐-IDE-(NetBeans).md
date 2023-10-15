@@ -155,7 +155,7 @@ Juan Sebastian Cueva Valdivieso
 
 
 
-`Una vez hecho lo anterior crearemos nuestro primer ¨Hola mundo¨ en java. Para ello escribiremos el siguiente comando "System.out.println(¨Texto¨);" dentro de " public static void main(String[] args)". Una vez realizado aplastaremos la tecla F6 de nuestro teclado para hacer correr nuestro primer programa.`
+`Una vez hecho lo anterior crearemos nuestro primer ¨Hola mundo¨ en java. Para ello escribiremos el siguiente comando "System.out.println(¨Texto¨);" dentro de "public static void main(String[] args)". Una vez realizado aplastaremos la tecla F6 de nuestro teclado para hacer correr nuestro primer programa.`
  
 <p align="center">
  <img src="https://github.com/JU4NSCV/APEB1-TALLER-1/blob/main/carbon%20(2).png" width="400" height="150">    
