@@ -36,8 +36,8 @@ Juan Sebastian Cueva Valdivieso
 
 
  <p align="center">
-       <img src="https://github.com/JU4NSCV/APEB1-TALLER-1/blob/main/2.PNG" width="500" height="380">
-       <img src="https://github.com/JU4NSCV/APEB1-TALLER-1/blob/main/3.PNG" width="500" height="380">
+       <img src="https://github.com/JU4NSCV/APEB1-TALLER-1/blob/main/2.PNG" width="460" height="340">
+       <img src="https://github.com/JU4NSCV/APEB1-TALLER-1/blob/main/3.PNG" width="460" height="340">
     </p>
 
 `En Change podemos cambiar la ruta de instalación. En mi caso lo ubicare en una carpeta llamada: "lenguajes" dentro del disco C y daremos click en "OK" y Next`
