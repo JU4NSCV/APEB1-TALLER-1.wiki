@@ -153,6 +153,7 @@ Utilizaremos este comando previo al `git add .` primero para revisar los cabios 
     <br>
     A Continuacion modificaremos nuestro proyecto y lo volveremos a subir con el siguinte commit "Segundo commit". Para ello seguiremos el mismo orden de los comando previamente presentados. Si deseamos ver que ha cambiado utilizaremos "git status", antes de utilizar "git add .", este nos mostrara en royo lo modificado.
 </p>
+
 > [!NOTE]  
 > A la hora de modificar un archivo y/o documento NO sera necesario utilizar de nuevo el comando `git add .`
 
@@ -168,7 +169,8 @@ Utilizaremos este comando previo al `git add .` primero para revisar los cabios 
 </p>
 <p>
     <img src="https://github.com/JU4NSCV/APEB1-TALLER-1/blob/main/caps%20taller%202/add.PNG?raw=true"><img src="https://github.com/JU4NSCV/APEB1-TALLER-1/blob/main/caps%20taller%202/25.PNG?raw=true"><img src="https://github.com/JU4NSCV/APEB1-TALLER-1/blob/main/caps%20taller%202/push.PNG?raw=true">
-    Repetimos la misma secuencia de comando. En este caso dentro del commit pondremos "Tercer commit" y asi de forma consecutiva. Nos ayudara a seguir un orden y conocer los cambios realizados dentro de nuestro repositorio
+    <br>    
+Repetimos la misma secuencia de comando. En este caso dentro del commit pondremos "Tercer commit" y asi de forma consecutiva. Nos ayudara a seguir un orden y conocer los cambios realizados dentro de nuestro repositorio
 </p>
 </details>
 </details>
